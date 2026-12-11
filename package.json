@@ -38,7 +38,7 @@
     "ajv": "^8.20.0",
     "pi-subagents": "0.76.0",
     "typescript": "^5.8.0",
-    "vitest": "^3.0.0"
+    "vitest": "^5.1.2"
   },
   "dependencies": {
     "jiti": "^2.7.0",
